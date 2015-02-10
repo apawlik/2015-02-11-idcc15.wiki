@@ -1,1 +1,14 @@
-Welcome to the 2015-02-11-idcc15 wiki!
+This Wiki is for use of all the participants of the IDCC2015 Workshop _Data Carpentry: using APIs to access life science data available on the web - IDCC2015 Workshop_
+
+We will use this Wiki for the group work during the workshops to:
+
+**I.** Share and record your experiences with regards to the "taster" lesson we will run at the beginning of the workshop. The following questions should help you to guide the discussion in your group and allow for more :
+1. How did this style of lesson feel? 
+2. What was good? 
+3. What was missing? 
+4. What would I improve?
+5. How? Would that be beneficial for what I do at work? if so how?
+
+**II.** Capture 3 improvements we would like to make to the lesson, the style of teaching and so on. (these can be anything - sequence, fixing typos, adding more explanation etc.)
+
+**III.** The "collaborative lesson development/improvement" will be done via GitHub website interface. Leveraging GitHub infrastructure we will show the participants how even without knowing Git and GitHub it is possible to improve training material built by a community. 
