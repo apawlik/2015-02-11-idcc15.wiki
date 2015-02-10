@@ -9,14 +9,15 @@ We will use this Wiki for the group work during the workshops to:
 * 4. What would I improve?
 * 5. How? Would that be beneficial for what I do at work? if so how?
 
-[Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---breakout-discussion-notes)[Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2-breakout-discussion-notes)
-[Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3-breakout-discussion-notes)
+* [Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---breakout-discussion-notes)
+* [Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2-breakout-discussion-notes)
+* [Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3-breakout-discussion-notes)
 
 
 **II.** Capture 3 improvements we would like to make to the lesson, the style of teaching and so on. (these can be anything - sequence, fixing typos, adding more explanation etc.)
-[Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---suggested-changes)
-[Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2---suggested-changes)
-[Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3---suggested-changes)
+* [Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---suggested-changes)
+* [Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2---suggested-changes)
+* [Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3---suggested-changes)
 
 
 **III.** The "collaborative lesson development/improvement" will be done via GitHub website interface. Leveraging GitHub infrastructure we will show the participants how even without knowing Git and GitHub it is possible to improve training material built by a community. 
