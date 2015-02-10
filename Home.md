@@ -8,8 +8,8 @@ We will use this Wiki for the group work during the workshops to:
 * 3. What was missing? 
 * 4. What would I improve?
 * 5. How? Would that be beneficial for what I do at work? if so how?
-[Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---breakout-discussion-notes)
-[Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2-breakout-discussion-notes)
+
+[Group 1](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-1---breakout-discussion-notes)[Group 2](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-2-breakout-discussion-notes)
 [Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3-breakout-discussion-notes)
 
 
