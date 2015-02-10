@@ -2,7 +2,7 @@ This Wiki is for use of all the participants of the IDCC2015 Workshop _Data Carp
 
 We will use this Wiki for the group work during the workshops to:
 
-**I.** Share and record your experiences with regards to the "taster" lesson we will run at the beginning of the workshop. The following questions should help you to guide the discussion in your group and allow for more :
+**I.** Share and record your experiences with regards to the "taster" lesson we will run at the beginning of the workshop. The following questions should help you to guide the discussion in your group:
 1. How did this style of lesson feel? 
 2. What was good? 
 3. What was missing? 
