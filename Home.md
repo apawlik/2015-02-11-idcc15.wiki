@@ -19,6 +19,7 @@ We will use this Wiki for the group work during the workshops to:
 * [Group 3](https://github.com/apawlik/2015-02-11-idcc15/wiki/Group-3---suggested-changes)
 
 [All R lessons for Data Carpentry](https://github.com/apawlik/datacarpentry/tree/master/lessons/R)
+
 [More R lessons from Software Carpentry (more advanced material)](https://github.com/apawlik/r-novice-inflammation) 
 
 **III.** The "collaborative lesson development/improvement" will be done via GitHub website interface. Leveraging GitHub infrastructure we will show the participants how even without knowing Git and GitHub it is possible to improve training material built by a community. 
