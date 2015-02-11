@@ -3,6 +3,7 @@
 ## Argument
 
 ## Class
+[R Manual definition for Class](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Object-orientation)
 
 ## Data Frame
 [R Manual definition for Data Frame](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Data-frames)
