@@ -3,6 +3,7 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 * Definition used during the class
 * Notes about what equivalents are in other common languages like Python, for those students who are familiar with another language and are trying to translate these items to equivalents in that language
 * Links to definitions in the R manual
+* Links to where the term was introduced in the Data Carpentry lesson materials
 
 # Terms to define
 
