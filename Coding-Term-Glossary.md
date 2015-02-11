@@ -11,15 +11,17 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="array"></a>Array
 
-## Class
+## <a name="attribute"></a>Attribute
+
+## <a name="class"></a>Class
 [R Manual definition for Class](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Object-orientation)
 
-## Data Frame
+## <a name="dataframe"></a>Data Frame
 [R Manual definition for Data Frame](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Data-frames)
 
-## Data Type
+## <a name="datatype"></a>Data Type
 
-## Data Structure
+## <a name="datastructure"></a>Data Structure
 
 ## Factor
 
