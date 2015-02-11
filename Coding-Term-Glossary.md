@@ -23,15 +23,15 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="datastructure"></a>Data Structure
 
-## Factor
+## <a name="factor"></a>Factor
 
-## Function
+## <a name="function"></a>Function
 
-## Level
+## <a name="level"></a>Level
 
-## Object
+## <a name="object"></a>Object
 
-## Operator
+## <a name="operator"></a>Operator
 
 ## Package
 
