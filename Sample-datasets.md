@@ -1,6 +1,10 @@
 Participants are encouraged to share information about data repositories and datasets they use.
 For the purpose of using data in a workshop, data should be open access. When access to data is restricted, metadata may still be useful. 
 
+Sample data sets:
+* Journal subscription costs -- FOIs to UK universities http://figshare.com/articles/Journal_subscription_costs_FOIs_to_UK_universities/1186832 (file size = 104.76 KB)
+
+
 Resources and suggested data repositories:
 * OpenAire -- https://www.openaire.eu Store of open repositories
 * DataCite -- https://www.datacite.org Metadata store
