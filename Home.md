@@ -22,4 +22,6 @@ We will use this Wiki for the group work during the workshops to:
 
 [More R lessons from Software Carpentry (more advanced material)](https://github.com/apawlik/r-novice-inflammation) 
 
+[This is a history of changes](https://github.com/apawlik/datacarpentry/commits/master) that the contributors made to the collection of materials to R.
+
 **III.** The "collaborative lesson development/improvement" will be done via GitHub website interface. Leveraging GitHub infrastructure we will show the participants how even without knowing Git and GitHub it is possible to improve training material built by a community. 
