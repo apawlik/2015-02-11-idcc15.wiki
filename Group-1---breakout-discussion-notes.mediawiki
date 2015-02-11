@@ -1,0 +1,29 @@
+* 1. How did this style of lesson feel?
+** Hard to teach when the class is very diverse
+
+* 2. What was good?
+** Alexandre was very responsive.
+** Having the lessons written out to follow when you are lost.
+** Using sticky notes is a good tip.
+
+* 3. What was missing?
+** Demonstration on how to record the steps you take and being able to provide a good example of that.
+*** For example, writing a script with documentation and how that makes the processing reproducible.
+** What the value of R is over other types of software packages.
+** Quick reference to basic terms of coding.
+*** How to figure out what the appropriate basic terms are.
+** Come up with a problem that we are going to solve that we can hang all the details on. Keep referring back to that.
+** List of reference terms with definitions like "list," "factor," etc.
+
+* 4. What would I improve?
+** People who get behind tend to be reluctant to "cause trouble" by holding up the group.
+** Having other people in the room helping out could create a distracting buzz.
+** Provide an assessment in advance to see what terms people are familiar with and which they aren't. 
+** Better expectation setting for the workshop; many people thought we would work with the data more. The title was misleading.
+
+* 5. How? Would that be beneficial for what I do at work? if so how?
+** Programmer found it helpful to know what R is and how it can be used, but doesn't know how how he would actually use what he learned here.
+** Good to know what R can do to explain it to others that work with their data archive.
+** Supervising students who work in R, so learning more about it is good.
+** Archive is all about reproducibility and knows that R has a suite of packages that help with reproducibility and wanted to learn more about that.
+** This format keeps students involved and interacting and awake.
