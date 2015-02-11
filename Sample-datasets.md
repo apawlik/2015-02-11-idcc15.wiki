@@ -13,3 +13,4 @@ Resources and suggested data repositories:
 * BioSharing -- http://www.biosharing.org/biodbcore A catalogue of databases
 * US government data -- http://www.data.gov/open-gov/ A central site for U.S. Government data
 * World Bank -- http://data.worldbank.org Free and open access to data about development in countries around the globe
+* Protein Data Bank in Europe -- http://www.ebi.ac.uk/pdbe/ European resource for the collection, organisation and dissemination of data on biological macromolecular structures
