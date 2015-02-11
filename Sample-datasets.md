@@ -11,3 +11,4 @@ Resources and suggested data repositories:
 * ISPS -- Yale Institution for Social and Policy Studies -- http://isps.yale.edu/research/data social science research data from field experiments, including code files for analyzing these data, requisite documentation to use and understand the data, and associated files
 * ArcGIS -- opendata.arcgis.com discover data across governments and geography
 * BioSharing -- http://www.biosharing.org/biodbcore A catalogue of databases
+* US government data -- http://www.data.gov/open-gov/ a central site for U.S. Government data,
