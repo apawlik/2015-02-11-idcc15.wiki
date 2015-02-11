@@ -6,8 +6,8 @@ Resources and suggested data repositories:
 * DataCite -- https://www.datacite.org metadata store
 * Dataverse -- http://dataverse.org Each dataverse contains datatsets or other dataverses, and each dataset contains descriptive metadata and data files (including documentation and code that accompany the data). 
 * re3data -- www.re3data.org/ registry of research data repositories
+* DataBib -- http://databib.org/index_subjects.php a searchable catalog / registry / directory / bibliography of research data repositories
 * Interuniversity Consortium for Political and Social Research (ICPSR) -- https://www.icpsr.umich.edu/icpsrweb/landing.jsp  a data archive of more than 500,000 files of research in the social sciences
 * Yale Institution for Social and Policy Studies (ISPS) -- http://isps.yale.edu/research/data social science research data from field experiments, including code files for analyzing these data, requisite documentation to use and understand the data, and associated files
 * ArcGIS -- opendata.arcgis.com discover data across governments and geography
-* DataBib -- http://databib.org/index_subjects.php a searchable catalog / registry / directory / bibliography of research data repositories
 * BioSharing -- http://www.biosharing.org/biodbcore A catalogue of databases
