@@ -52,7 +52,7 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="variable"></a>Variable
 
-[A-D](argument)[E-H](factor)[I-L](level)[M-P](object)[Q-T]()[U-X](variable)[Y-Z]()
+[[A-D]](#argument)[[E-H]](#factor)[I-L](#level)[M-P](#object)[Q-T]()[U-X](#variable)[Y-Z]()
 
 
 
