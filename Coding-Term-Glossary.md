@@ -5,6 +5,7 @@
 ## Class
 
 ## Data Frame
+[R Manual definition for Data Frame](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Data-frames)
 
 ## Data Type
 
