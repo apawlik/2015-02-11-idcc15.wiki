@@ -8,6 +8,8 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="argument"></a>Argument
 
+## <a name="array"></a>Array
+
 ## Class
 [R Manual definition for Class](http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Object-orientation)
 
