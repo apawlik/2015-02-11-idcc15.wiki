@@ -1,5 +1,10 @@
-# Terms to define
+# Purpose
+The plan is to include here basic coding and/or R terms used during the lessons as a quick reference guide for students. For each term it might be good to include:
+* Definition used during the class
+* Notes about what equivalents are in other common languages like Python, for those students who are familiar with another language and are trying to translate these items to equivalents in that language
+* Links to definitions in the R manual
 
+# Terms to define
 
 ## <a name="argument"></a>Argument
 
