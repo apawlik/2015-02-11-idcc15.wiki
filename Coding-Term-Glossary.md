@@ -23,7 +23,18 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="datastructure"></a>Data Structure
 
-## <a name="factor"></a>Factor
+### <a name="vector"></a>Vector
+[R Manual section for Vectors and assignments ]http://cran.r-project.org/doc/manuals/r-release/R-intro.html#Vectors-and-assignment
+
+### <a name="factor"></a>Factor
+
+### <a name="matrices"></a>Matrices
+
+### <a name="arrays"></a>Arrays
+
+### <a name="dataframes"></a>Data Frames
+
+### <a name="lists"></a>Lists
 
 ## <a name="function"></a>Function
 
@@ -41,6 +52,6 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="variable"></a>Variable
 
-## <a name="vector"></a>Vector
+
 
 
