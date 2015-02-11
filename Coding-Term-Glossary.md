@@ -33,14 +33,14 @@ The plan is to include here basic coding and/or R terms used during the lessons 
 
 ## <a name="operator"></a>Operator
 
-## Package
+## <a name="package"></a>Package
 
-## Script
+## <a name="script"></a>Script
 
-## Type
+## <a name="type"></a>Type
 
-## Variable
+## <a name="variable"></a>Variable
 
-## Vector
+## <a name="vector"></a>Vector
 
 
