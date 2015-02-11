@@ -14,7 +14,7 @@ Resources and suggested data repositories:
 * ICPSR -- Interuniversity Consortium for Political and Social Research -- https://www.icpsr.umich.edu/icpsrweb/landing.jsp  a data archive of more than 500,000 files of research in the social sciences
 * ISPS -- Yale Institution for Social and Policy Studies -- http://isps.yale.edu/research/data Social science research data from field experiments, including code files for analyzing these data, requisite documentation to use and understand the data, and associated files
 * ArcGIS -- opendata.arcgis.com Discover data across governments and geography
-* BioSharing -- http://www.biosharing.org/biodbcore A catalogue of databases
+* BioSharing -- http://www.biosharing.org/biodbcore A catalogue of biological databases
 * US government data -- http://www.data.gov/open-gov/ A central site for U.S. Government data
 * World Bank -- http://data.worldbank.org Free and open access to data about development in countries around the globe
 * Protein Data Bank in Europe -- http://www.ebi.ac.uk/pdbe/ European data on biological macromolecular structures
